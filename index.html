@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calendar</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <aside>
+    <h1 id="name"></h1>
+    <p id="role"></p>
+    <p id="bio"></p>
+    <p id="place"></p>
+    <nav id="links"></nav>
+  </aside>
+  <section aria-label="Calendar">
+    <header>
+      <h2 id="month" aria-live="polite"></h2>
+      <div>
+        <button id="prev" aria-label="Previous month">‹</button>
+        <button id="today">Today</button>
+        <button id="next" aria-label="Next month">›</button>
+      </div>
+    </header>
+    <div class="grid week"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div>
+    <div class="grid" id="days"></div>
+    <div class="agenda">
+      <h3 id="picked"></h3>
+      <ul id="list"></ul>
+      <form id="add">
+        <input type="time" id="time" aria-label="Time">
+        <input id="what" placeholder="Add a personal note" aria-label="Note" maxlength="80" required>
+        <button>Add note</button>
+      </form>
+      <small>Notes are saved only in this browser.</small>
+    </div>
+  </section>
+</main>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

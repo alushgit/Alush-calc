@@ -1,0 +1,34 @@
+:root{color-scheme:light dark;--bg:#eef0f6;--card:#fff;--ink:#171b33;--mute:#666b85;--line:#dcdfea;--side:#1f2557;--gold:#c9a45c}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1022;--card:#171a33;--ink:#eceefa;--mute:#9ca0bd;--line:#2b2f52;--side:#252b66}}
+*{box-sizing:border-box;margin:0}
+body{font:16px/1.6 Manrope,system-ui,sans-serif;background:var(--bg);color:var(--ink);padding:clamp(12px,4vw,48px)}
+main{max-width:1100px;margin:auto;display:grid;grid-template-columns:320px 1fr;background:var(--card);border-radius:20px;overflow:hidden;box-shadow:0 30px 70px -35px #1f255780}
+aside{background:var(--side);color:#f4f2ff;padding:40px 32px;border-right:4px solid var(--gold);overflow-wrap:anywhere}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.15}
+h1{font-size:2.6rem;margin-bottom:8px}
+#role{color:var(--gold);font-weight:600}
+#bio,#place{margin-top:20px}
+nav{display:flex;flex-direction:column;gap:6px;margin-top:28px}
+a{color:inherit;text-underline-offset:4px}
+section{padding:32px;min-width:0}
+header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:24px}
+h2{font-size:2rem}
+button,input{font:inherit;color:inherit;background:transparent;border:1px solid var(--line);border-radius:8px;padding:6px 14px}
+button{cursor:pointer}button:hover{border-color:var(--gold)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.week{color:var(--mute);font-size:.8rem;text-align:center;margin-bottom:8px}
+#days button{aspect-ratio:1;padding:4px;border-color:transparent;position:relative}
+#days button:hover{border-color:var(--gold)}
+#days .out{color:var(--mute);opacity:.45}
+#days .now{box-shadow:inset 0 0 0 2px var(--gold)}
+#days [aria-pressed=true]{background:var(--side);color:#fff}
+#days .has::after{content:"";position:absolute;bottom:7px;left:calc(50% - 3px);width:6px;height:6px;border-radius:50%;background:var(--gold)}
+.agenda{margin-top:28px;border-top:1px solid var(--line);padding-top:20px}
+ul{list-style:none;padding:0;margin:10px 0 16px}
+li{display:flex;gap:12px;padding:8px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+li span{flex:1}
+form{display:flex;gap:8px;flex-wrap:wrap}
+#what{flex:1;min-width:160px}
+small{color:var(--mute)}
+@media(max-width:800px){main{grid-template-columns:1fr}aside{border-right:0;border-bottom:4px solid var(--gold)}section{padding:20px 12px}}
