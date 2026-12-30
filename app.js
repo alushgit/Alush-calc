@@ -60,3 +60,17 @@ $("add").onsubmit = e => {
   save(); e.target.reset(); render();
 };
 render();
+
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
+let prompter;
+const standalone = matchMedia("(display-mode: standalone)").matches || navigator.standalone;
+$("install").hidden = !!standalone;
+addEventListener("beforeinstallprompt", e => { e.preventDefault(); prompter = e; });
+addEventListener("appinstalled", () => { $("install").hidden = true; $("help").hidden = true; });
+$("install").onclick = async () => {
+  if (prompter) { prompter.prompt(); await prompter.userChoice; prompter = null; return; }
+  $("help").hidden = false;
+  $("help").textContent = /iphone|ipad|ipod/i.test(navigator.userAgent)
+    ? "On iPhone or iPad: tap Share, then Add to Home Screen."
+    : "Open your browser menu and choose Install app or Add to Home screen.";
+};

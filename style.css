@@ -1,9 +1,9 @@
-:root{color-scheme:light dark;--bg:#eef0f6;--card:#fff;--ink:#171b33;--mute:#666b85;--line:#dcdfea;--side:#1f2557;--gold:#c9a45c}
-@media(prefers-color-scheme:dark){:root{--bg:#0e1022;--card:#171a33;--ink:#eceefa;--mute:#9ca0bd;--line:#2b2f52;--side:#252b66}}
+:root{color-scheme:light dark;--bg:#e9efeb;--card:#fffefb;--ink:#10221c;--mute:#5c6f67;--line:#d8e1da;--side:#0d3b2e;--gold:#d6b473}
+@media(prefers-color-scheme:dark){:root{--bg:#06140f;--card:#0d211a;--ink:#edf4ef;--mute:#93aaa0;--line:#21392f;--side:#12503e}}
 *{box-sizing:border-box;margin:0}
 body{font:16px/1.6 Manrope,system-ui,sans-serif;background:var(--bg);color:var(--ink);padding:clamp(12px,4vw,48px)}
-main{max-width:1100px;margin:auto;display:grid;grid-template-columns:320px 1fr;background:var(--card);border-radius:20px;overflow:hidden;box-shadow:0 30px 70px -35px #1f255780}
-aside{background:var(--side);color:#f4f2ff;padding:40px 32px;border-right:4px solid var(--gold);overflow-wrap:anywhere}
+main{max-width:1100px;margin:auto;display:grid;grid-template-columns:320px 1fr;background:var(--card);border-radius:20px;overflow:hidden;box-shadow:0 30px 70px -35px #0d3b2e80}
+aside{background:var(--side);color:#f6f1e4;padding:40px 32px;border-right:4px solid var(--gold);overflow-wrap:anywhere}
 h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.15}
 h1{font-size:2.6rem;margin-bottom:8px}
 #role{color:var(--gold);font-weight:600}
@@ -32,3 +32,8 @@ form{display:flex;gap:8px;flex-wrap:wrap}
 #what{flex:1;min-width:160px}
 small{color:var(--mute)}
 @media(max-width:800px){main{grid-template-columns:1fr}aside{border-right:0;border-bottom:4px solid var(--gold)}section{padding:20px 12px}}
+#install{display:block;width:100%;margin-bottom:32px;padding:13px;border:0;border-radius:99px;font-weight:600;color:#10221c;background:linear-gradient(120deg,#f3dfae,#d6b473);animation:glow 2.2s ease-in-out infinite}
+@keyframes glow{0%,100%{box-shadow:0 0 6px #d6b47366}50%{box-shadow:0 0 26px 4px #d6b473cc}}
+@media(prefers-reduced-motion:reduce){#install{animation:none;box-shadow:0 0 16px #d6b47399}}
+#install[hidden],#help[hidden]{display:none}
+#help{margin:-18px 0 28px;font-size:.9rem}

@@ -1,13 +1,13 @@
 // Edit this file with your own details, then commit. Dates use YYYY-MM-DD.
 window.SITE = {
-  name: "ALUSH DEV",
-  title: "SOFTWARE ENGR. ",
-  bio: "I'M A NEW DEVELOPER..",
-  location: "KANO",
-  email: "alushdev@gmail.com",
+  name: "Your Name",
+  title: "Your job or role",
+  bio: "Write one or two sentences about who you are and what people can book or follow here.",
+  location: "Your city",
+  email: "you@example.com",
   links: [
-    { label: "GitHub", url: "https://github.com/alushdev" },
-    { label: "LinkedIn", url: "https://linkedin.com/in/alushdev" }
+    { label: "GitHub", url: "https://github.com/your-username" },
+    { label: "LinkedIn", url: "https://linkedin.com/in/your-username" }
   ],
   // Events that every visitor sees
   events: [
